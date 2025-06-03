@@ -1,0 +1,10 @@
+- [🏠 Home](./Home)
+- [🧑‍⚖️ Judges](./Judges)
+  - [Types](./Judges/#types-of-judges)
+    - [Participants Main](./Judges/#participants-main)
+    - [Participants Side](./Judges/#participants-side)
+    - [Beer Side](./Judges/#beer-side)
+- [📺 Screens](./Screens)
+  - [Types of screens](./Screens/#types-of-screens)
+  - [Full Screen](./Screens/#full-screen)
+  

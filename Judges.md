@@ -1,4 +1,4 @@
-# How to use the application
+# Judges - How to use the judge-it application ⚓
 
 ## Types of judges
 
