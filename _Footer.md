@@ -1,0 +1,1 @@
+This project is licensed under [Apache 2.0](https://github.com/itu-campuscup/judge-it/blob/6a6ff4582650c7eca508ce93ea0634a34b8a68a3/LICENSE) and is owned by the board of [CampusCup](https://campuscup.dk/about).
