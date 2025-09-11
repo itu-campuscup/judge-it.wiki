@@ -2,11 +2,7 @@
 
 The screens responsible can change what statistics they want shown on the screens.
 There are multiple types of screens.
-To switch between each screen, use the burger menu in the top left corner of the screen.
-> Note: We will probably remove the burger menu
-
-> Note: The selectors on the screens vary depending on the type of screen.
-> Most will have a selector for which year to show statistics for, while others will have selectors for which team or contestant to show statistics for.
+To switch between each screen, use the top horizontal menu, which are also mapped so you can use the numbers on your keyboard.
 
 ## Types of screens
 
@@ -16,6 +12,12 @@ To switch between each screen, use the burger menu in the top left corner of the
   Shows the top five sailors for the selected year.
 - Spinning
   Shows the top five spinners for the selected year.
+- Contestants
+  Can compare two participants against each other.
+- Teams
+  Can compare two teams against each other.
+- Heat
+  Shows the current heat and who won.
 
 ## Full Screen
 
